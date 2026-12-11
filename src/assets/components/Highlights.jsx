@@ -24,7 +24,11 @@ const Highlights = () => {
             <Highlight
               icon={<FontAwesomeIcon icon="tags" />}
               title="Affordable"
+<<<<<<< HEAD
               para="Get your hands on popular books for as little as $10"
+=======
+              para="Get your hands on popular books for as little as #10"
+>>>>>>> 73e7169de566161d034e5c73465b5caade2c2b3c
             />
           </div>
         </div>
